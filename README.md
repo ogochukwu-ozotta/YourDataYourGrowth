@@ -8,10 +8,10 @@ Turn your Google Calendar into a personal time-tracking and review dashboard —
 
 This Apps Script project reads events from your Google Calendar, extracts structured categories from event titles, and populates a Google Sheet with:
 
-- **Calendar Events Raw** — every tagged event with duration, date, and category
-- **Weekly Summary** — total hours and category breakdown for the current week
-- **Monthly Summary** — one row per month with category columns (great for charts)
-- **Yearly Summary** — year-to-date totals by category
+- **Calendar Events Raw**: every tagged event with duration, date, and category
+- **Weekly Summary**: total hours and category breakdown for the current week
+- **Monthly Summary**: one row per month with category columns (great for charts)
+- **Yearly Summary**: year-to-date totals by category
 
 An optional weekly email delivers your summary straight to your inbox.
 
@@ -122,17 +122,17 @@ Run `createWeeklyTrigger()` once to set up a Monday 6am trigger automatically.
 
 After your first successful run, add charts manually from the Google Sheet:
 
-**Chart 1 — Monthly Hours Trend (Line Chart)**
+**Chart 1: Monthly Hours Trend (Line Chart)**
 - Data source: `Monthly Summary`
 - X-axis: `Month`
 - Series: `Total Hours`
 
-**Chart 2 — Monthly Category Breakdown (Stacked Column Chart)**
+**Chart 2: Monthly Category Breakdown (Stacked Column Chart)**
 - Data source: `Monthly Summary`
 - X-axis: `Month`
 - Series: All category columns
 
-**Chart 3 — Yearly Category Totals (Pie or Bar Chart)**
+**Chart 3: Yearly Category Totals (Pie or Bar Chart)**
 - Data source: `Yearly Summary` (lower category table)
 - One segment per category
 
@@ -156,10 +156,10 @@ After your first successful run, add charts manually from the Google Sheet:
 
 ## Dashboard Options
 
-### Option A — Whole-Life Dashboard
+### Option A: Whole-Life Dashboard
 Track everything: `STUDY`, `WORK`, `CONTENT`, `HEALTH`, `KIDS`, `SHOPPING`, `CONSULTATION`
 
-### Option B — Professional-Growth Dashboard
+### Option B: Professional-Growth Dashboard
 Filter to growth categories only: `STUDY`, `WORK`, `CONTENT`, `CONSULTATION`
 
 To filter categories, modify the `normalizeEvents_` function to add a category allowlist:
